@@ -1,13 +1,5 @@
-# Deep Learning
-
-- [ ] Numerical Optimization, Neural network overview
-- [ ] DNN 
-- [ ] CNN
-- [ ] RNN
-- [ ] Training method
-- [ ] More Advanced topics
-
-# Probability 
+# [[Deep Learning]]
+# [[Probability]] 
 
 - [ ] Measure space
 - [ ] integration
@@ -16,6 +8,6 @@
 - [ ] stopping time and martingale 
 - [ ] Marginagle limit theorems
 
-# ODE
+# [[ODE]]
 
 - [ ] 
