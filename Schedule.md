@@ -1,4 +1,4 @@
-# [[Deep Learning]]
-# [[Probability]] 
-
-# [[ODE]]
+# Current Readings 
+## [[Deep Learning]]
+## [[Probability]] 
+## [[ODE]]
