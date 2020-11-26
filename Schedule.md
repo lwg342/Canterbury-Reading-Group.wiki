@@ -2,5 +2,3 @@
 # [[Probability]] 
 
 # [[ODE]]
-
-- [ ] 
