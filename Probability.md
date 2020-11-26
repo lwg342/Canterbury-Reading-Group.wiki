@@ -1,6 +1,6 @@
 # Probability I
-- [ ] Measure space
-- [ ] integration
+- [x] Measure space
+- [x] integration
 - [ ] convergence concept and independence 
 - [ ] LLN and CLT
 - [ ] stopping time and martingale 
